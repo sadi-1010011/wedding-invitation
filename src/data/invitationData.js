@@ -25,7 +25,7 @@ export const invitationData = {
     isoTargetDate: "2027-01-09T11:00:00+05:30",
     calendar: {
       title: "Nikah Ceremony of Adhil K & Amina Fidha R M",
-      details: "You are warmly invited to celebrate the Nikah Ceremony of Adhil K & Amina Fidha R M at Rayyan House, Moodadi.",
+      details: "You are warmly invited to celebrate the Nikah Ceremony of Adhil K & Amina Fidha R M at Rayyan House, Moodadi.\n\nLocation: https://maps.app.goo.gl/EpzTzR5vA8eL5Lsr6?g_st=aw",
       location: "Rayyan House, Moodadi, Kozhikode, Kerala",
       // Google Calendar requires an end time; default 1-hour block from 11:00 AM IST (05:30 UTC)
       startUtc: "20270109T053000Z",
@@ -49,7 +49,7 @@ export const invitationData = {
     title: "Rayyan House",
     sub: "Moodadi, Kozhikode, Kerala",
     mapEmbedUrl: "https://maps.google.com/maps?q=Rayyan%20House%2C%20Moodadi%2C%20Kozhikode%2C%20Kerala&t=m&z=15&output=embed",
-    mapLinkUrl: "https://www.google.com/maps/search/?api=1&query=Rayyan%20House%2C%20Moodadi%2C%20Kozhikode%2C%20Kerala"
+    mapLinkUrl: "https://maps.app.goo.gl/EpzTzR5vA8eL5Lsr6?g_st=aw"
   },
 
   closing: {
