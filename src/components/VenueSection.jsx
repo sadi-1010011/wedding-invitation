@@ -28,6 +28,7 @@ export default function VenueSection({ venueData }) {
             title={`Venue Map - ${title}`}
             loading="lazy"
             allowFullScreen
+            referrerPolicy="strict-origin-when-cross-origin"
           />
         </div>
 

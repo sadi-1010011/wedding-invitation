@@ -48,7 +48,7 @@ export const invitationData = {
   venue: {
     title: "Rayyan House",
     sub: "Moodadi, Kozhikode, Kerala",
-    mapEmbedUrl: "https://maps.google.com/maps?q=Rayyan%20House%2C%20Moodadi%2C%20Kozhikode%2C%20Kerala&t=m&z=15&output=embed",
+    mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3910.17589943352!2d75.6605900760829!3d11.467226288726437!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba689d0cdb37133%3A0xee4dd9cfabf1f9ec!2sAjmal%20kc's%20home%20(Rayyan)!5e0!3m2!1sen!2sin!4v1798605731476!5m2!1sen!2sin",
     mapLinkUrl: "https://maps.app.goo.gl/EpzTzR5vA8eL5Lsr6?g_st=aw"
   },
 
